@@ -4,7 +4,7 @@ from langdetect import detect
 import datetime, os, webbrowser, requests
 
 # ================= CONFIG =================
-GROQ_API_KEY = "PASTE_YOUR_GROQ_API_KEY_HERE"
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 app = Flask(__name__)
